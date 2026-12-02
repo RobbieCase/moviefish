@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-01 04:06 UTC",
+  "generated_at": "2026-12-02 11:57 UTC",
   "sample": false,
   "movies": [
     {
-      "title": "Wildwood",
-      "release_date": "2026-10-23",
-      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "title": "Club Kid",
+      "release_date": "2026-11-06",
+      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "buzz": {
-        "pos": 68,
-        "neu": 23,
-        "neg": 9,
-        "score": 71.9,
+        "pos": 44,
+        "neu": 44,
+        "neg": 11,
+        "score": 60.5,
         "analyzed": 400,
-        "total": 6841,
-        "video_id": "dtr5JL1zkiM"
+        "total": 857,
+        "video_id": "guKEdb_iRXw"
       },
-      "composite": 86.8,
-      "spread": 2.4,
+      "composite": 82.9,
+      "spread": 8.6,
       "contested": false,
       "sources": {
-        "tmdb": 85,
-        "imdb": 87,
-        "metacritic": 87,
-        "letterboxd": 87.4
+        "tmdb": 80,
+        "imdb": 81,
+        "metacritic": 81,
+        "letterboxd": 88.6
       }
     },
     {
@@ -30,12 +30,12 @@
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
       "buzz": {
-        "pos": 64,
-        "neu": 30,
+        "pos": 66,
+        "neu": 28,
         "neg": 6,
-        "score": 70.5,
+        "score": 70.8,
         "analyzed": 400,
-        "total": 1293,
+        "total": 1298,
         "video_id": "Haw_sznA5aQ"
       },
       "composite": 79.7,
@@ -48,23 +48,46 @@
       }
     },
     {
+      "title": "Spider-Man: Brand New Day",
+      "release_date": "2026-07-31",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "buzz": {
+        "pos": 46,
+        "neu": 34,
+        "neg": 20,
+        "score": 58.3,
+        "analyzed": 400,
+        "total": 2444,
+        "video_id": "Tt5F0DQoWJA"
+      },
+      "composite": 76.9,
+      "spread": 18,
+      "contested": false,
+      "sources": {
+        "tmdb": 84,
+        "imdb": 80,
+        "metacritic": 66,
+        "letterboxd": 80.4
+      }
+    },
+    {
       "title": "I Play Rocky",
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
       "buzz": {
-        "pos": 64,
-        "neu": 28,
+        "pos": 66,
+        "neu": 27,
         "neg": 8,
-        "score": 69.4,
+        "score": 70.2,
         "analyzed": 400,
-        "total": 9869,
+        "total": 9879,
         "video_id": "V_g_Ut0jO-0"
       },
-      "composite": 74.8,
-      "spread": 15,
+      "composite": 75.1,
+      "spread": 16,
       "contested": false,
       "sources": {
-        "tmdb": 83,
+        "tmdb": 84,
         "metacritic": 68,
         "letterboxd": 76.8
       }
@@ -74,65 +97,42 @@
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
       "buzz": {
-        "pos": 47,
-        "neu": 53,
+        "pos": 50,
+        "neu": 50,
         "neg": 0,
-        "score": 66.4,
-        "analyzed": 17,
-        "total": 23,
+        "score": 68.0,
+        "analyzed": 18,
+        "total": 24,
         "video_id": "QMBDrPr5f-g"
       },
-      "composite": 73.0,
+      "composite": 72.8,
       "spread": 13.0,
       "contested": false,
       "sources": {
-        "tmdb": 73,
+        "tmdb": 72,
         "imdb": 70,
         "metacritic": 81,
         "letterboxd": 68.0
       }
     },
     {
-      "title": "Wicker",
-      "release_date": "2026-10-23",
-      "poster": "https://image.tmdb.org/t/p/w342/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "buzz": {
-        "pos": 42,
-        "neu": 44,
-        "neg": 14,
-        "score": 59.4,
-        "analyzed": 270,
-        "total": 506,
-        "video_id": "3FqCH-Q_3TM"
-      },
-      "composite": 72.7,
-      "spread": 5,
-      "contested": false,
-      "sources": {
-        "tmdb": 75,
-        "imdb": 74,
-        "metacritic": 70,
-        "letterboxd": 72.8
-      }
-    },
-    {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "release_date": "2026-11-25",
-      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
       "buzz": {
-        "pos": 46,
+        "pos": 45,
         "neu": 38,
-        "neg": 16,
-        "score": 59.5,
+        "neg": 17,
+        "score": 59.3,
         "analyzed": 400,
-        "total": 1802,
+        "total": 1814,
         "video_id": "fJH-wfSXnWg"
       },
-      "composite": 72.0,
-      "spread": 9,
+      "composite": 72.2,
+      "spread": 10,
       "contested": false,
       "sources": {
-        "tmdb": 77,
+        "tmdb": 78,
         "metacritic": 68,
         "letterboxd": 73.0
       }
@@ -143,81 +143,28 @@
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "buzz": {
         "pos": 50,
-        "neu": 28,
-        "neg": 23,
+        "neu": 26,
+        "neg": 24,
         "score": 59.3,
         "analyzed": 400,
-        "total": 6175,
+        "total": 6192,
         "video_id": "fS35YSjopjE"
       },
-      "composite": 71.0,
-      "spread": 24.0,
+      "composite": 71.1,
+      "spread": 23.8,
       "contested": false,
       "sources": {
-        "tmdb": 76,
+        "tmdb": 77,
         "imdb": 76,
         "metacritic": 55,
-        "letterboxd": 79.0
-      }
-    },
-    {
-      "title": "Clayface",
-      "release_date": "2026-10-23",
-      "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "buzz": {
-        "pos": 40,
-        "neu": 30,
-        "neg": 29,
-        "score": 53.0,
-        "analyzed": 400,
-        "total": 15597,
-        "video_id": "OGO4Mqvo3jI"
-      },
-      "composite": 69.9,
-      "spread": 17,
-      "contested": false,
-      "sources": {
-        "tmdb": 74,
-        "imdb": 75,
-        "metacritic": 58,
-        "letterboxd": 74.2
-      }
-    },
-    {
-      "title": "A Talent for Murder",
-      "release_date": "2026-10-23",
-      "poster": "https://image.tmdb.org/t/p/w342/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
-      "buzz": {
-        "pos": 45,
-        "neu": 35,
-        "neg": 20,
-        "score": 58.8,
-        "analyzed": 159,
-        "total": 299,
-        "video_id": "IzFgGhFrx0o"
-      },
-      "composite": 66.5,
-      "spread": 9.2,
-      "contested": false,
-      "sources": {
-        "tmdb": 72,
-        "metacritic": 67,
-        "letterboxd": 62.8
+        "letterboxd": 78.8
       }
     },
     {
       "title": "Steps",
       "release_date": "2026-11-20",
       "poster": "https://image.tmdb.org/t/p/w342/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "buzz": {
-        "pos": 100,
-        "neu": 0,
-        "neg": 0,
-        "score": 89.5,
-        "analyzed": 1,
-        "total": 1,
-        "video_id": "qBJ9viz5gH4"
-      },
+      "buzz": null,
       "composite": 63.0,
       "spread": 17,
       "contested": false,
@@ -232,21 +179,21 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "buzz": {
-        "pos": 66,
+        "pos": 67,
         "neu": 22,
         "neg": 12,
-        "score": 69.3,
+        "score": 69.8,
         "analyzed": 400,
-        "total": 3851,
+        "total": 3850,
         "video_id": "KXO21xZdUaM"
       },
-      "composite": 60.1,
-      "spread": 9,
+      "composite": 59.8,
+      "spread": 8,
       "contested": false,
       "sources": {
-        "tmdb": 65,
+        "tmdb": 64,
         "metacritic": 56,
-        "letterboxd": 61.2
+        "letterboxd": 61.0
       }
     },
     {
@@ -254,12 +201,12 @@
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
       "buzz": {
-        "pos": 69,
+        "pos": 70,
         "neu": 24,
         "neg": 7,
-        "score": 73.0,
+        "score": 73.1,
         "analyzed": 400,
-        "total": 2798,
+        "total": 2809,
         "video_id": "l_Ozo1xUgbU"
       },
       "composite": 59.7,
@@ -276,43 +223,21 @@
       "release_date": "2026-10-30",
       "poster": "https://image.tmdb.org/t/p/w342/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
       "buzz": {
-        "pos": 43,
-        "neu": 57,
-        "neg": 0,
-        "score": 66.6,
-        "analyzed": 7,
-        "total": 7,
-        "video_id": "IjwRPeXNq-E"
+        "pos": 37,
+        "neu": 40,
+        "neg": 23,
+        "score": 54.4,
+        "analyzed": 400,
+        "total": 965,
+        "video_id": "CPFkLjHfKoc"
       },
-      "composite": 58.7,
+      "composite": 58.8,
       "spread": 32,
       "contested": true,
       "sources": {
         "tmdb": 75,
         "metacritic": 43,
-        "letterboxd": 64.6
-      }
-    },
-    {
-      "title": "Focker In-Law",
-      "release_date": "2026-11-25",
-      "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-      "buzz": {
-        "pos": 39,
-        "neu": 42,
-        "neg": 19,
-        "score": 57.9,
-        "analyzed": 400,
-        "total": 5716,
-        "video_id": "vyISuWUWcFs"
-      },
-      "composite": 55.6,
-      "spread": 32,
-      "contested": true,
-      "sources": {
-        "tmdb": 72,
-        "metacritic": 40,
-        "letterboxd": 61.4
+        "letterboxd": 64.8
       }
     },
     {
@@ -320,12 +245,12 @@
       "release_date": "2026-11-11",
       "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "buzz": {
-        "pos": 62,
-        "neu": 27,
+        "pos": 63,
+        "neu": 26,
         "neg": 11,
-        "score": 67.3,
+        "score": 68.0,
         "analyzed": 400,
-        "total": 3666,
+        "total": 3670,
         "video_id": "l0pTZqZWs-c"
       },
       "composite": 55.5,
@@ -338,14 +263,36 @@
       }
     },
     {
+      "title": "Focker In-Law",
+      "release_date": "2026-11-25",
+      "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+      "buzz": {
+        "pos": 39,
+        "neu": 41,
+        "neg": 20,
+        "score": 57.4,
+        "analyzed": 400,
+        "total": 5728,
+        "video_id": "vyISuWUWcFs"
+      },
+      "composite": 55.5,
+      "spread": 32,
+      "contested": true,
+      "sources": {
+        "tmdb": 72,
+        "metacritic": 40,
+        "letterboxd": 61.2
+      }
+    },
+    {
       "title": "The Cat in the Hat",
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "buzz": {
-        "pos": 43,
-        "neu": 33,
+        "pos": 42,
+        "neu": 34,
         "neg": 24,
-        "score": 57.1,
+        "score": 56.7,
         "analyzed": 400,
         "total": 3004,
         "video_id": "Vuv0kqGWjno"
@@ -365,13 +312,13 @@
       "release_date": "2026-10-30",
       "poster": "https://image.tmdb.org/t/p/w342/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
       "buzz": {
-        "pos": 0,
-        "neu": 100,
-        "neg": 0,
-        "score": 50.0,
-        "analyzed": 1,
-        "total": 1,
-        "video_id": "kGOrf4g2qtE"
+        "pos": 48,
+        "neu": 41,
+        "neg": 11,
+        "score": 61.0,
+        "analyzed": 400,
+        "total": 858,
+        "video_id": "aHrMFtt40_Q"
       },
       "composite": 51.3,
       "spread": 21.2,
@@ -387,12 +334,12 @@
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "buzz": {
-        "pos": 49,
-        "neu": 36,
-        "neg": 15,
-        "score": 61.2,
+        "pos": 51,
+        "neu": 34,
+        "neg": 14,
+        "score": 61.9,
         "analyzed": 400,
-        "total": 2781,
+        "total": 2782,
         "video_id": "ORxw68y3lyw"
       },
       "composite": 49.2,
@@ -409,21 +356,21 @@
       "release_date": "2026-11-18",
       "poster": "https://image.tmdb.org/t/p/w342/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
       "buzz": {
-        "pos": 48,
-        "neu": 37,
+        "pos": 49,
+        "neu": 36,
         "neg": 15,
-        "score": 60.7,
+        "score": 61.3,
         "analyzed": 400,
-        "total": 1556,
+        "total": 1560,
         "video_id": "xzh7HzLXXpk"
       },
-      "composite": 43.0,
+      "composite": 42.9,
       "spread": 40,
       "contested": true,
       "sources": {
         "tmdb": 66,
         "metacritic": 26,
-        "letterboxd": 46.2
+        "letterboxd": 46.0
       }
     }
   ]
