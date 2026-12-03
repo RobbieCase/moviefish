@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 11:57 UTC",
+  "generated_at": "2026-12-03 16:01 UTC",
   "sample": false,
   "movies": [
     {
@@ -9,10 +9,10 @@
       "buzz": {
         "pos": 44,
         "neu": 44,
-        "neg": 11,
-        "score": 60.5,
+        "neg": 12,
+        "score": 60.4,
         "analyzed": 400,
-        "total": 857,
+        "total": 871,
         "video_id": "guKEdb_iRXw"
       },
       "composite": 82.9,
@@ -33,9 +33,9 @@
         "pos": 66,
         "neu": 28,
         "neg": 6,
-        "score": 70.8,
+        "score": 71.2,
         "analyzed": 400,
-        "total": 1298,
+        "total": 1302,
         "video_id": "Haw_sznA5aQ"
       },
       "composite": 79.7,
@@ -52,13 +52,13 @@
       "release_date": "2026-07-31",
       "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "buzz": {
-        "pos": 46,
-        "neu": 34,
-        "neg": 20,
-        "score": 58.3,
+        "pos": 38,
+        "neu": 39,
+        "neg": 24,
+        "score": 54.0,
         "analyzed": 400,
-        "total": 2444,
-        "video_id": "Tt5F0DQoWJA"
+        "total": 45898,
+        "video_id": "8TZMtslA3UY"
       },
       "composite": 76.9,
       "spread": 18,
@@ -77,19 +77,41 @@
       "buzz": {
         "pos": 66,
         "neu": 27,
-        "neg": 8,
-        "score": 70.2,
+        "neg": 7,
+        "score": 70.4,
         "analyzed": 400,
-        "total": 9879,
+        "total": 9887,
         "video_id": "V_g_Ut0jO-0"
       },
-      "composite": 75.1,
-      "spread": 16,
+      "composite": 74.8,
+      "spread": 15,
       "contested": false,
       "sources": {
-        "tmdb": 84,
+        "tmdb": 83,
         "metacritic": 68,
         "letterboxd": 76.8
+      }
+    },
+    {
+      "title": "Behemoth!",
+      "release_date": "2026-12-04",
+      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "buzz": {
+        "pos": 48,
+        "neu": 38,
+        "neg": 15,
+        "score": 60.6,
+        "analyzed": 255,
+        "total": 366,
+        "video_id": "I6tMFYT9s7E"
+      },
+      "composite": 74.5,
+      "spread": 21,
+      "contested": false,
+      "sources": {
+        "tmdb": 64,
+        "metacritic": 85,
+        "letterboxd": 70.2
       }
     },
     {
@@ -105,11 +127,11 @@
         "total": 24,
         "video_id": "QMBDrPr5f-g"
       },
-      "composite": 72.8,
+      "composite": 72.5,
       "spread": 13.0,
       "contested": false,
       "sources": {
-        "tmdb": 72,
+        "tmdb": 70,
         "imdb": 70,
         "metacritic": 81,
         "letterboxd": 68.0
@@ -120,19 +142,19 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
       "buzz": {
-        "pos": 45,
+        "pos": 46,
         "neu": 38,
         "neg": 17,
-        "score": 59.3,
+        "score": 59.4,
         "analyzed": 400,
-        "total": 1814,
+        "total": 1818,
         "video_id": "fJH-wfSXnWg"
       },
-      "composite": 72.2,
-      "spread": 10,
+      "composite": 72.0,
+      "spread": 9,
       "contested": false,
       "sources": {
-        "tmdb": 78,
+        "tmdb": 77,
         "metacritic": 68,
         "letterboxd": 73.0
       }
@@ -143,21 +165,21 @@
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "buzz": {
         "pos": 50,
-        "neu": 26,
+        "neu": 25,
         "neg": 24,
-        "score": 59.3,
+        "score": 59.1,
         "analyzed": 400,
-        "total": 6192,
+        "total": 6197,
         "video_id": "fS35YSjopjE"
       },
-      "composite": 71.1,
-      "spread": 23.8,
+      "composite": 70.9,
+      "spread": 23.6,
       "contested": false,
       "sources": {
-        "tmdb": 77,
+        "tmdb": 76,
         "imdb": 76,
         "metacritic": 55,
-        "letterboxd": 78.8
+        "letterboxd": 78.6
       }
     },
     {
@@ -179,21 +201,21 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "buzz": {
-        "pos": 67,
+        "pos": 66,
         "neu": 22,
-        "neg": 12,
+        "neg": 11,
         "score": 69.8,
         "analyzed": 400,
-        "total": 3850,
+        "total": 3869,
         "video_id": "KXO21xZdUaM"
       },
-      "composite": 59.8,
-      "spread": 8,
+      "composite": 59.9,
+      "spread": 9,
       "contested": false,
       "sources": {
-        "tmdb": 64,
+        "tmdb": 65,
         "metacritic": 56,
-        "letterboxd": 61.0
+        "letterboxd": 60.8
       }
     },
     {
@@ -201,12 +223,12 @@
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
       "buzz": {
-        "pos": 70,
-        "neu": 24,
-        "neg": 7,
-        "score": 73.1,
+        "pos": 71,
+        "neu": 23,
+        "neg": 6,
+        "score": 74.2,
         "analyzed": 400,
-        "total": 2809,
+        "total": 2823,
         "video_id": "l_Ozo1xUgbU"
       },
       "composite": 59.7,
@@ -226,40 +248,18 @@
         "pos": 37,
         "neu": 40,
         "neg": 23,
-        "score": 54.4,
+        "score": 54.6,
         "analyzed": 400,
-        "total": 965,
+        "total": 975,
         "video_id": "CPFkLjHfKoc"
       },
-      "composite": 58.8,
+      "composite": 58.7,
       "spread": 32,
       "contested": true,
       "sources": {
         "tmdb": 75,
         "metacritic": 43,
-        "letterboxd": 64.8
-      }
-    },
-    {
-      "title": "Ghost Soldier",
-      "release_date": "2026-11-11",
-      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "buzz": {
-        "pos": 63,
-        "neu": 26,
-        "neg": 11,
-        "score": 68.0,
-        "analyzed": 400,
-        "total": 3670,
-        "video_id": "l0pTZqZWs-c"
-      },
-      "composite": 55.5,
-      "spread": 45,
-      "contested": true,
-      "sources": {
-        "tmdb": 86,
-        "metacritic": 41,
-        "letterboxd": 51.8
+        "letterboxd": 64.6
       }
     },
     {
@@ -267,12 +267,12 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
       "buzz": {
-        "pos": 39,
+        "pos": 41,
         "neu": 41,
-        "neg": 20,
-        "score": 57.4,
+        "neg": 18,
+        "score": 58.6,
         "analyzed": 400,
-        "total": 5728,
+        "total": 5738,
         "video_id": "vyISuWUWcFs"
       },
       "composite": 55.5,
@@ -281,7 +281,29 @@
       "sources": {
         "tmdb": 72,
         "metacritic": 40,
-        "letterboxd": 61.2
+        "letterboxd": 61.0
+      }
+    },
+    {
+      "title": "Ghost Soldier",
+      "release_date": "2026-11-11",
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "buzz": {
+        "pos": 64,
+        "neu": 26,
+        "neg": 11,
+        "score": 67.9,
+        "analyzed": 400,
+        "total": 3692,
+        "video_id": "l0pTZqZWs-c"
+      },
+      "composite": 55.3,
+      "spread": 44,
+      "contested": true,
+      "sources": {
+        "tmdb": 85,
+        "metacritic": 41,
+        "letterboxd": 51.8
       }
     },
     {
@@ -289,12 +311,12 @@
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "buzz": {
-        "pos": 42,
+        "pos": 44,
         "neu": 34,
-        "neg": 24,
-        "score": 56.7,
+        "neg": 22,
+        "score": 57.6,
         "analyzed": 400,
-        "total": 3004,
+        "total": 3005,
         "video_id": "Vuv0kqGWjno"
       },
       "composite": 53.2,
@@ -315,16 +337,16 @@
         "pos": 48,
         "neu": 41,
         "neg": 11,
-        "score": 61.0,
+        "score": 61.1,
         "analyzed": 400,
-        "total": 858,
+        "total": 859,
         "video_id": "aHrMFtt40_Q"
       },
-      "composite": 51.3,
-      "spread": 21.2,
+      "composite": 51.5,
+      "spread": 22.2,
       "contested": false,
       "sources": {
-        "tmdb": 66,
+        "tmdb": 67,
         "metacritic": 49,
         "letterboxd": 44.8
       }
@@ -334,10 +356,10 @@
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "buzz": {
-        "pos": 51,
-        "neu": 34,
-        "neg": 14,
-        "score": 61.9,
+        "pos": 50,
+        "neu": 36,
+        "neg": 15,
+        "score": 61.0,
         "analyzed": 400,
         "total": 2782,
         "video_id": "ORxw68y3lyw"
@@ -349,28 +371,6 @@
         "tmdb": 66,
         "metacritic": 27,
         "letterboxd": 61.2
-      }
-    },
-    {
-      "title": "Madden",
-      "release_date": "2026-11-18",
-      "poster": "https://image.tmdb.org/t/p/w342/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "buzz": {
-        "pos": 49,
-        "neu": 36,
-        "neg": 15,
-        "score": 61.3,
-        "analyzed": 400,
-        "total": 1560,
-        "video_id": "xzh7HzLXXpk"
-      },
-      "composite": 42.9,
-      "spread": 40,
-      "contested": true,
-      "sources": {
-        "tmdb": 66,
-        "metacritic": 26,
-        "letterboxd": 46.0
       }
     }
   ]
