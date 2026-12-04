@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-03 16:01 UTC",
+  "generated_at": "2026-12-04 21:35 UTC",
   "sample": false,
   "movies": [
     {
       "title": "Club Kid",
       "release_date": "2026-11-06",
-      "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/qqkYZHi7dQDSqY2WkJQ4tDhIWTf.jpg",
       "buzz": {
         "pos": 44,
         "neu": 44,
         "neg": 12,
-        "score": 60.4,
+        "score": 60.5,
         "analyzed": 400,
-        "total": 871,
+        "total": 879,
         "video_id": "guKEdb_iRXw"
       },
-      "composite": 82.9,
-      "spread": 8.6,
+      "composite": 82.8,
+      "spread": 9.6,
       "contested": false,
       "sources": {
-        "tmdb": 80,
+        "tmdb": 79,
         "imdb": 81,
         "metacritic": 81,
         "letterboxd": 88.6
@@ -33,9 +33,9 @@
         "pos": 66,
         "neu": 28,
         "neg": 6,
-        "score": 71.2,
+        "score": 71.0,
         "analyzed": 400,
-        "total": 1302,
+        "total": 1304,
         "video_id": "Haw_sznA5aQ"
       },
       "composite": 79.7,
@@ -52,12 +52,12 @@
       "release_date": "2026-07-31",
       "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "buzz": {
-        "pos": 38,
+        "pos": 37,
         "neu": 39,
         "neg": 24,
-        "score": 54.0,
+        "score": 53.9,
         "analyzed": 400,
-        "total": 45898,
+        "total": 45896,
         "video_id": "8TZMtslA3UY"
       },
       "composite": 76.9,
@@ -71,16 +71,38 @@
       }
     },
     {
+      "title": "Behemoth!",
+      "release_date": "2026-12-04",
+      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "buzz": {
+        "pos": 48,
+        "neu": 38,
+        "neg": 14,
+        "score": 60.5,
+        "analyzed": 263,
+        "total": 380,
+        "video_id": "I6tMFYT9s7E"
+      },
+      "composite": 75.3,
+      "spread": 17,
+      "contested": false,
+      "sources": {
+        "tmdb": 68,
+        "metacritic": 85,
+        "letterboxd": 70.0
+      }
+    },
+    {
       "title": "I Play Rocky",
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
       "buzz": {
-        "pos": 66,
-        "neu": 27,
+        "pos": 65,
+        "neu": 28,
         "neg": 7,
-        "score": 70.4,
+        "score": 69.9,
         "analyzed": 400,
-        "total": 9887,
+        "total": 9896,
         "video_id": "V_g_Ut0jO-0"
       },
       "composite": 74.8,
@@ -90,28 +112,6 @@
         "tmdb": 83,
         "metacritic": 68,
         "letterboxd": 76.8
-      }
-    },
-    {
-      "title": "Behemoth!",
-      "release_date": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "buzz": {
-        "pos": 48,
-        "neu": 38,
-        "neg": 15,
-        "score": 60.6,
-        "analyzed": 255,
-        "total": 366,
-        "video_id": "I6tMFYT9s7E"
-      },
-      "composite": 74.5,
-      "spread": 21,
-      "contested": false,
-      "sources": {
-        "tmdb": 64,
-        "metacritic": 85,
-        "letterboxd": 70.2
       }
     },
     {
@@ -143,11 +143,11 @@
       "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
       "buzz": {
         "pos": 46,
-        "neu": 38,
-        "neg": 17,
-        "score": 59.4,
+        "neu": 37,
+        "neg": 16,
+        "score": 59.8,
         "analyzed": 400,
-        "total": 1818,
+        "total": 1824,
         "video_id": "fJH-wfSXnWg"
       },
       "composite": 72.0,
@@ -164,19 +164,19 @@
       "release_date": "2026-11-20",
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "buzz": {
-        "pos": 50,
-        "neu": 25,
+        "pos": 52,
+        "neu": 24,
         "neg": 24,
-        "score": 59.1,
+        "score": 59.8,
         "analyzed": 400,
-        "total": 6197,
+        "total": 6200,
         "video_id": "fS35YSjopjE"
       },
-      "composite": 70.9,
+      "composite": 71.1,
       "spread": 23.6,
       "contested": false,
       "sources": {
-        "tmdb": 76,
+        "tmdb": 77,
         "imdb": 76,
         "metacritic": 55,
         "letterboxd": 78.6
@@ -203,41 +203,41 @@
       "buzz": {
         "pos": 66,
         "neu": 22,
-        "neg": 11,
-        "score": 69.8,
+        "neg": 12,
+        "score": 69.6,
         "analyzed": 400,
-        "total": 3869,
+        "total": 3879,
         "video_id": "KXO21xZdUaM"
       },
-      "composite": 59.9,
+      "composite": 59.8,
       "spread": 9,
       "contested": false,
       "sources": {
         "tmdb": 65,
         "metacritic": 56,
-        "letterboxd": 60.8
+        "letterboxd": 60.6
       }
     },
     {
       "title": "Ebenezer",
       "release_date": "2026-11-13",
-      "poster": "https://image.tmdb.org/t/p/w342/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
       "buzz": {
-        "pos": 71,
-        "neu": 23,
+        "pos": 69,
+        "neu": 24,
         "neg": 6,
-        "score": 74.2,
+        "score": 73.5,
         "analyzed": 400,
-        "total": 2823,
+        "total": 2834,
         "video_id": "l_Ozo1xUgbU"
       },
-      "composite": 59.7,
+      "composite": 59.6,
       "spread": 29,
       "contested": true,
       "sources": {
         "tmdb": 75,
         "metacritic": 46,
-        "letterboxd": 64.2
+        "letterboxd": 64.0
       }
     },
     {
@@ -245,12 +245,12 @@
       "release_date": "2026-10-30",
       "poster": "https://image.tmdb.org/t/p/w342/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
       "buzz": {
-        "pos": 37,
+        "pos": 38,
         "neu": 40,
-        "neg": 23,
-        "score": 54.6,
+        "neg": 22,
+        "score": 54.9,
         "analyzed": 400,
-        "total": 975,
+        "total": 986,
         "video_id": "CPFkLjHfKoc"
       },
       "composite": 58.7,
@@ -263,25 +263,48 @@
       }
     },
     {
+      "title": "Violent Night 2",
+      "release_date": "2026-12-04",
+      "poster": "https://image.tmdb.org/t/p/w342/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+      "buzz": {
+        "pos": 52,
+        "neu": 35,
+        "neg": 13,
+        "score": 62.4,
+        "analyzed": 400,
+        "total": 3099,
+        "video_id": "FmM2giDwLAE"
+      },
+      "composite": 56.8,
+      "spread": 23,
+      "contested": false,
+      "sources": {
+        "tmdb": 68,
+        "imdb": 62,
+        "metacritic": 45,
+        "letterboxd": 56.6
+      }
+    },
+    {
       "title": "Focker In-Law",
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
       "buzz": {
-        "pos": 41,
+        "pos": 39,
         "neu": 41,
-        "neg": 18,
-        "score": 58.6,
+        "neg": 20,
+        "score": 57.8,
         "analyzed": 400,
-        "total": 5738,
+        "total": 5748,
         "video_id": "vyISuWUWcFs"
       },
-      "composite": 55.5,
+      "composite": 55.4,
       "spread": 32,
       "contested": true,
       "sources": {
         "tmdb": 72,
         "metacritic": 40,
-        "letterboxd": 61.0
+        "letterboxd": 60.8
       }
     },
     {
@@ -289,12 +312,12 @@
       "release_date": "2026-11-11",
       "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "buzz": {
-        "pos": 64,
+        "pos": 63,
         "neu": 26,
         "neg": 11,
-        "score": 67.9,
+        "score": 67.7,
         "analyzed": 400,
-        "total": 3692,
+        "total": 3697,
         "video_id": "l0pTZqZWs-c"
       },
       "composite": 55.3,
@@ -311,12 +334,12 @@
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "buzz": {
-        "pos": 44,
+        "pos": 43,
         "neu": 34,
         "neg": 22,
-        "score": 57.6,
+        "score": 57.4,
         "analyzed": 400,
-        "total": 3005,
+        "total": 3012,
         "video_id": "Vuv0kqGWjno"
       },
       "composite": 53.2,
@@ -326,7 +349,7 @@
         "tmdb": 74,
         "imdb": 67,
         "metacritic": 19,
-        "letterboxd": 61.2
+        "letterboxd": 61.0
       }
     },
     {
@@ -337,16 +360,16 @@
         "pos": 48,
         "neu": 41,
         "neg": 11,
-        "score": 61.1,
+        "score": 61.4,
         "analyzed": 400,
-        "total": 859,
+        "total": 861,
         "video_id": "aHrMFtt40_Q"
       },
-      "composite": 51.5,
-      "spread": 22.2,
+      "composite": 51.3,
+      "spread": 21.2,
       "contested": false,
       "sources": {
-        "tmdb": 67,
+        "tmdb": 66,
         "metacritic": 49,
         "letterboxd": 44.8
       }
@@ -356,12 +379,12 @@
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "buzz": {
-        "pos": 50,
-        "neu": 36,
-        "neg": 15,
-        "score": 61.0,
+        "pos": 52,
+        "neu": 34,
+        "neg": 14,
+        "score": 61.7,
         "analyzed": 400,
-        "total": 2782,
+        "total": 2780,
         "video_id": "ORxw68y3lyw"
       },
       "composite": 49.2,
