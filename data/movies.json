@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 04:32 UTC",
+  "generated_at": "2026-12-15 10:57 UTC",
   "sample": false,
   "movies": [
     {
@@ -10,9 +10,9 @@
         "pos": 46,
         "neu": 42,
         "neg": 12,
-        "score": 60.7,
+        "score": 61.0,
         "analyzed": 400,
-        "total": 948,
+        "total": 949,
         "video_id": "guKEdb_iRXw"
       },
       "composite": 86.7,
@@ -27,23 +27,45 @@
       }
     },
     {
+      "title": "Wild Horse Nine",
+      "release_date": "2026-11-06",
+      "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+      "buzz": {
+        "pos": 66,
+        "neu": 28,
+        "neg": 5,
+        "score": 71.6,
+        "analyzed": 400,
+        "total": 1315,
+        "video_id": "Haw_sznA5aQ"
+      },
+      "composite": 85.8,
+      "spread": 14,
+      "contested": false,
+      "sources": {
+        "tmdb": 79,
+        "rotten_tomatoes": 93,
+        "letterboxd": 82.8
+      }
+    },
+    {
       "title": "Ray Gunn",
       "release_date": "2026-12-04",
       "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "buzz": {
         "pos": 56,
-        "neu": 34,
+        "neu": 33,
         "neg": 10,
-        "score": 63.9,
+        "score": 64.1,
         "analyzed": 400,
-        "total": 12023,
+        "total": 12029,
         "video_id": "VL-xjzQFWsY"
       },
-      "composite": 83.2,
+      "composite": 83.0,
       "spread": 15.2,
       "contested": false,
       "sources": {
-        "tmdb": 86,
+        "tmdb": 85,
         "rotten_tomatoes": 90,
         "letterboxd": 74.8
       }
@@ -53,21 +75,21 @@
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
       "buzz": {
-        "pos": 66,
+        "pos": 67,
         "neu": 26,
-        "neg": 8,
-        "score": 70.6,
+        "neg": 7,
+        "score": 70.8,
         "analyzed": 400,
-        "total": 10026,
+        "total": 10017,
         "video_id": "V_g_Ut0jO-0"
       },
-      "composite": 82.7,
-      "spread": 10.8,
+      "composite": 82.6,
+      "spread": 11.0,
       "contested": false,
       "sources": {
         "tmdb": 83,
         "rotten_tomatoes": 88,
-        "letterboxd": 77.2
+        "letterboxd": 77.0
       }
     },
     {
@@ -75,13 +97,13 @@
       "release_date": "2026-07-31",
       "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "buzz": {
-        "pos": 38,
-        "neu": 38,
-        "neg": 24,
-        "score": 54.4,
+        "pos": 45,
+        "neu": 44,
+        "neg": 11,
+        "score": 61.6,
         "analyzed": 400,
-        "total": 45860,
-        "video_id": "8TZMtslA3UY"
+        "total": 822,
+        "video_id": "E1kipafZW2I"
       },
       "composite": 79.7,
       "spread": 24,
@@ -97,21 +119,21 @@
     {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "release_date": "2026-11-25",
-      "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
       "buzz": {
         "pos": 48,
-        "neu": 37,
+        "neu": 36,
         "neg": 16,
-        "score": 60.2,
+        "score": 60.4,
         "analyzed": 400,
-        "total": 1862,
+        "total": 1867,
         "video_id": "fJH-wfSXnWg"
       },
-      "composite": 73.6,
-      "spread": 8,
+      "composite": 73.8,
+      "spread": 9,
       "contested": false,
       "sources": {
-        "tmdb": 77,
+        "tmdb": 78,
         "rotten_tomatoes": 77,
         "metacritic": 69,
         "letterboxd": 72.8
@@ -127,14 +149,14 @@
         "neg": 16,
         "score": 59.9,
         "analyzed": 305,
-        "total": 448,
+        "total": 451,
         "video_id": "I6tMFYT9s7E"
       },
-      "composite": 73.2,
+      "composite": 73.5,
       "spread": 9.6,
       "contested": false,
       "sources": {
-        "tmdb": 70,
+        "tmdb": 71,
         "rotten_tomatoes": 79,
         "letterboxd": 69.4
       }
@@ -154,39 +176,16 @@
       }
     },
     {
-      "title": "INK",
-      "release_date": "2026-12-11",
-      "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-      "buzz": {
-        "pos": 42,
-        "neu": 42,
-        "neg": 16,
-        "score": 59.0,
-        "analyzed": 153,
-        "total": 234,
-        "video_id": "IdIaiqvtUCw"
-      },
-      "composite": 71.0,
-      "spread": 11.8,
-      "contested": false,
-      "sources": {
-        "tmdb": 69,
-        "imdb": 68,
-        "metacritic": 79,
-        "letterboxd": 67.2
-      }
-    },
-    {
       "title": "The Hunger Games: Sunrise on the Reaping",
       "release_date": "2026-11-20",
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "buzz": {
-        "pos": 51,
+        "pos": 53,
         "neu": 26,
-        "neg": 23,
-        "score": 59.7,
+        "neg": 22,
+        "score": 60.7,
         "analyzed": 400,
-        "total": 6240,
+        "total": 6246,
         "video_id": "fS35YSjopjE"
       },
       "composite": 70.1,
@@ -201,23 +200,46 @@
       }
     },
     {
+      "title": "INK",
+      "release_date": "2026-12-11",
+      "poster": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+      "buzz": {
+        "pos": 42,
+        "neu": 42,
+        "neg": 16,
+        "score": 59.0,
+        "analyzed": 154,
+        "total": 237,
+        "video_id": "IdIaiqvtUCw"
+      },
+      "composite": 69.7,
+      "spread": 18,
+      "contested": false,
+      "sources": {
+        "tmdb": 61,
+        "imdb": 68,
+        "metacritic": 79,
+        "letterboxd": 67.2
+      }
+    },
+    {
       "title": "Hexed",
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "buzz": {
-        "pos": 68,
-        "neu": 21,
+        "pos": 69,
+        "neu": 19,
         "neg": 12,
-        "score": 70.2,
+        "score": 70.6,
         "analyzed": 400,
-        "total": 3940,
+        "total": 3943,
         "video_id": "KXO21xZdUaM"
       },
-      "composite": 64.5,
+      "composite": 64.7,
       "spread": 8.8,
       "contested": false,
       "sources": {
-        "tmdb": 64,
+        "tmdb": 65,
         "rotten_tomatoes": 69,
         "letterboxd": 60.2
       }
@@ -227,12 +249,12 @@
       "release_date": "2026-11-06",
       "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "buzz": {
-        "pos": 45,
+        "pos": 46,
         "neu": 34,
         "neg": 20,
-        "score": 58.7,
+        "score": 59.1,
         "analyzed": 400,
-        "total": 3025,
+        "total": 3027,
         "video_id": "Vuv0kqGWjno"
       },
       "composite": 58.3,
@@ -247,47 +269,47 @@
       }
     },
     {
-      "title": "Ghost Soldier",
-      "release_date": "2026-11-11",
-      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-      "buzz": {
-        "pos": 65,
-        "neu": 24,
-        "neg": 10,
-        "score": 68.8,
-        "analyzed": 400,
-        "total": 3732,
-        "video_id": "l0pTZqZWs-c"
-      },
-      "composite": 55.1,
-      "spread": 46,
-      "contested": true,
-      "sources": {
-        "tmdb": 86,
-        "rotten_tomatoes": 40,
-        "letterboxd": 51.6
-      }
-    },
-    {
       "title": "How to Rob a Bank",
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "buzz": {
-        "pos": 46,
-        "neu": 42,
-        "neg": 12,
-        "score": 62.3,
-        "analyzed": 212,
-        "total": 359,
-        "video_id": "B9XOzCUvFB8"
+        "pos": 51,
+        "neu": 35,
+        "neg": 14,
+        "score": 61.7,
+        "analyzed": 400,
+        "total": 2848,
+        "video_id": "ORxw68y3lyw"
       },
-      "composite": 54.8,
-      "spread": 24,
-      "contested": false,
+      "composite": 55.0,
+      "spread": 25,
+      "contested": true,
       "sources": {
-        "tmdb": 66,
+        "tmdb": 67,
         "rotten_tomatoes": 42,
         "letterboxd": 60.8
+      }
+    },
+    {
+      "title": "Ghost Soldier",
+      "release_date": "2026-11-11",
+      "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+      "buzz": {
+        "pos": 67,
+        "neu": 23,
+        "neg": 10,
+        "score": 69.6,
+        "analyzed": 400,
+        "total": 3734,
+        "video_id": "l0pTZqZWs-c"
+      },
+      "composite": 54.4,
+      "spread": 43,
+      "contested": true,
+      "sources": {
+        "tmdb": 83,
+        "rotten_tomatoes": 40,
+        "letterboxd": 51.6
       }
     },
     {
@@ -295,12 +317,12 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
       "buzz": {
-        "pos": 41,
+        "pos": 39,
         "neu": 40,
-        "neg": 20,
-        "score": 58.8,
+        "neg": 21,
+        "score": 58.0,
         "analyzed": 400,
-        "total": 5798,
+        "total": 5800,
         "video_id": "vyISuWUWcFs"
       },
       "composite": 54.1,
@@ -319,13 +341,13 @@
       "buzz": {
         "pos": 53,
         "neu": 34,
-        "neg": 13,
-        "score": 63.1,
+        "neg": 12,
+        "score": 63.5,
         "analyzed": 400,
-        "total": 3192,
+        "total": 3197,
         "video_id": "FmM2giDwLAE"
       },
-      "composite": 54.0,
+      "composite": 53.9,
       "spread": 25,
       "contested": true,
       "sources": {
@@ -333,7 +355,7 @@
         "imdb": 62,
         "rotten_tomatoes": 43,
         "metacritic": 48,
-        "letterboxd": 54.4
+        "letterboxd": 54.2
       }
     },
     {
@@ -342,20 +364,20 @@
       "poster": "https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "buzz": {
         "pos": 50,
-        "neu": 34,
+        "neu": 35,
         "neg": 15,
-        "score": 61.3,
-        "analyzed": 145,
-        "total": 230,
+        "score": 61.1,
+        "analyzed": 146,
+        "total": 231,
         "video_id": "2ZW9QDB_PHA"
       },
-      "composite": 53.7,
-      "spread": 16,
+      "composite": 53.8,
+      "spread": 17,
       "contested": false,
       "sources": {
-        "tmdb": 61,
+        "tmdb": 62,
         "rotten_tomatoes": 45,
-        "letterboxd": 58.0
+        "letterboxd": 57.8
       }
     }
   ]
