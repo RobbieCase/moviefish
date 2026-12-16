@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 10:57 UTC",
+  "generated_at": "2026-12-16 06:45 UTC",
   "sample": false,
   "movies": [
     {
@@ -10,9 +10,9 @@
         "pos": 46,
         "neu": 42,
         "neg": 12,
-        "score": 61.0,
+        "score": 61.1,
         "analyzed": 400,
-        "total": 949,
+        "total": 955,
         "video_id": "guKEdb_iRXw"
       },
       "composite": 86.7,
@@ -23,29 +23,7 @@
         "imdb": 81,
         "rotten_tomatoes": 98,
         "metacritic": 84,
-        "letterboxd": 88.4
-      }
-    },
-    {
-      "title": "Wild Horse Nine",
-      "release_date": "2026-11-06",
-      "poster": "https://image.tmdb.org/t/p/w342/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-      "buzz": {
-        "pos": 66,
-        "neu": 28,
-        "neg": 5,
-        "score": 71.6,
-        "analyzed": 400,
-        "total": 1315,
-        "video_id": "Haw_sznA5aQ"
-      },
-      "composite": 85.8,
-      "spread": 14,
-      "contested": false,
-      "sources": {
-        "tmdb": 79,
-        "rotten_tomatoes": 93,
-        "letterboxd": 82.8
+        "letterboxd": 88.2
       }
     },
     {
@@ -54,11 +32,11 @@
       "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "buzz": {
         "pos": 56,
-        "neu": 33,
-        "neg": 10,
-        "score": 64.1,
+        "neu": 32,
+        "neg": 12,
+        "score": 63.6,
         "analyzed": 400,
-        "total": 12029,
+        "total": 12034,
         "video_id": "VL-xjzQFWsY"
       },
       "composite": 83.0,
@@ -78,9 +56,9 @@
         "pos": 67,
         "neu": 26,
         "neg": 7,
-        "score": 70.8,
+        "score": 70.6,
         "analyzed": 400,
-        "total": 10017,
+        "total": 10027,
         "video_id": "V_g_Ut0jO-0"
       },
       "composite": 82.6,
@@ -97,9 +75,9 @@
       "release_date": "2026-07-31",
       "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "buzz": {
-        "pos": 45,
-        "neu": 44,
-        "neg": 11,
+        "pos": 46,
+        "neu": 42,
+        "neg": 12,
         "score": 61.6,
         "analyzed": 400,
         "total": 822,
@@ -117,14 +95,38 @@
       }
     },
     {
+      "title": "Paper Tiger",
+      "release_date": "2026-11-13",
+      "poster": "https://image.tmdb.org/t/p/w342/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "buzz": {
+        "pos": 50,
+        "neu": 50,
+        "neg": 0,
+        "score": 68.0,
+        "analyzed": 18,
+        "total": 24,
+        "video_id": "QMBDrPr5f-g"
+      },
+      "composite": 75.3,
+      "spread": 18.8,
+      "contested": false,
+      "sources": {
+        "tmdb": 70,
+        "imdb": 70,
+        "rotten_tomatoes": 87,
+        "metacritic": 79,
+        "letterboxd": 68.2
+      }
+    },
+    {
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg",
       "buzz": {
         "pos": 48,
-        "neu": 36,
+        "neu": 37,
         "neg": 16,
-        "score": 60.4,
+        "score": 60.2,
         "analyzed": 400,
         "total": 1867,
         "video_id": "fJH-wfSXnWg"
@@ -137,28 +139,6 @@
         "rotten_tomatoes": 77,
         "metacritic": 69,
         "letterboxd": 72.8
-      }
-    },
-    {
-      "title": "Behemoth!",
-      "release_date": "2026-12-04",
-      "poster": "https://image.tmdb.org/t/p/w342/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-      "buzz": {
-        "pos": 46,
-        "neu": 38,
-        "neg": 16,
-        "score": 59.9,
-        "analyzed": 305,
-        "total": 451,
-        "video_id": "I6tMFYT9s7E"
-      },
-      "composite": 73.5,
-      "spread": 9.6,
-      "contested": false,
-      "sources": {
-        "tmdb": 71,
-        "rotten_tomatoes": 79,
-        "letterboxd": 69.4
       }
     },
     {
@@ -181,11 +161,11 @@
       "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "buzz": {
         "pos": 53,
-        "neu": 26,
+        "neu": 25,
         "neg": 22,
-        "score": 60.7,
+        "score": 60.5,
         "analyzed": 400,
-        "total": 6246,
+        "total": 6248,
         "video_id": "fS35YSjopjE"
       },
       "composite": 70.1,
@@ -227,12 +207,12 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "buzz": {
-        "pos": 69,
-        "neu": 19,
+        "pos": 66,
+        "neu": 22,
         "neg": 12,
-        "score": 70.6,
+        "score": 69.4,
         "analyzed": 400,
-        "total": 3943,
+        "total": 3949,
         "video_id": "KXO21xZdUaM"
       },
       "composite": 64.7,
@@ -245,49 +225,25 @@
       }
     },
     {
-      "title": "The Cat in the Hat",
-      "release_date": "2026-11-06",
-      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "buzz": {
-        "pos": 46,
-        "neu": 34,
-        "neg": 20,
-        "score": 59.1,
-        "analyzed": 400,
-        "total": 3027,
-        "video_id": "Vuv0kqGWjno"
-      },
-      "composite": 58.3,
-      "spread": 26,
-      "contested": true,
-      "sources": {
-        "tmdb": 73,
-        "imdb": 67,
-        "rotten_tomatoes": 50,
-        "metacritic": 47,
-        "letterboxd": 60.6
-      }
-    },
-    {
       "title": "How to Rob a Bank",
       "release_date": "2026-11-13",
       "poster": "https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "buzz": {
-        "pos": 51,
-        "neu": 35,
+        "pos": 50,
+        "neu": 36,
         "neg": 14,
-        "score": 61.7,
+        "score": 61.4,
         "analyzed": 400,
-        "total": 2848,
+        "total": 2852,
         "video_id": "ORxw68y3lyw"
       },
-      "composite": 55.0,
+      "composite": 54.9,
       "spread": 25,
       "contested": true,
       "sources": {
         "tmdb": 67,
         "rotten_tomatoes": 42,
-        "letterboxd": 60.8
+        "letterboxd": 60.6
       }
     },
     {
@@ -295,19 +251,19 @@
       "release_date": "2026-11-11",
       "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "buzz": {
-        "pos": 67,
-        "neu": 23,
+        "pos": 64,
+        "neu": 26,
         "neg": 10,
-        "score": 69.6,
+        "score": 68.2,
         "analyzed": 400,
-        "total": 3734,
+        "total": 3742,
         "video_id": "l0pTZqZWs-c"
       },
-      "composite": 54.4,
-      "spread": 43,
+      "composite": 54.6,
+      "spread": 44,
       "contested": true,
       "sources": {
-        "tmdb": 83,
+        "tmdb": 84,
         "rotten_tomatoes": 40,
         "letterboxd": 51.6
       }
@@ -318,11 +274,11 @@
       "poster": "https://image.tmdb.org/t/p/w342/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
       "buzz": {
         "pos": 39,
-        "neu": 40,
-        "neg": 21,
-        "score": 58.0,
+        "neu": 42,
+        "neg": 19,
+        "score": 58.2,
         "analyzed": 400,
-        "total": 5800,
+        "total": 5802,
         "video_id": "vyISuWUWcFs"
       },
       "composite": 54.1,
@@ -339,13 +295,13 @@
       "release_date": "2026-12-04",
       "poster": "https://image.tmdb.org/t/p/w342/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
       "buzz": {
-        "pos": 53,
-        "neu": 34,
-        "neg": 12,
-        "score": 63.5,
-        "analyzed": 400,
-        "total": 3197,
-        "video_id": "FmM2giDwLAE"
+        "pos": 56,
+        "neu": 17,
+        "neg": 28,
+        "score": 56.1,
+        "analyzed": 18,
+        "total": 23,
+        "video_id": "0Mdz8F6a1os"
       },
       "composite": 53.9,
       "spread": 25,
@@ -355,7 +311,7 @@
         "imdb": 62,
         "rotten_tomatoes": 43,
         "metacritic": 48,
-        "letterboxd": 54.2
+        "letterboxd": 54.0
       }
     },
     {
@@ -371,11 +327,11 @@
         "total": 231,
         "video_id": "2ZW9QDB_PHA"
       },
-      "composite": 53.8,
-      "spread": 17,
+      "composite": 53.6,
+      "spread": 16,
       "contested": false,
       "sources": {
-        "tmdb": 62,
+        "tmdb": 61,
         "rotten_tomatoes": 45,
         "letterboxd": 57.8
       }
