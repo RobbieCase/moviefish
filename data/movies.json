@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 20:40 UTC",
+  "generated_at": "2027-01-01 20:59 UTC",
   "sample": false,
   "movies": [
     {
@@ -7,19 +7,19 @@
       "release_date": "2026-12-25",
       "poster": "https://image.tmdb.org/t/p/w342/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
       "buzz": {
-        "pos": 57,
-        "neu": 35,
+        "pos": 56,
+        "neu": 36,
         "neg": 8,
-        "score": 64.1,
+        "score": 64.0,
         "analyzed": 400,
-        "total": 2124,
+        "total": 2129,
         "video_id": "ufeJbTNq-BI"
       },
-      "composite": 80.4,
-      "spread": 26,
-      "contested": true,
+      "composite": 81.5,
+      "spread": 21,
+      "contested": false,
       "sources": {
-        "tmdb": 68,
+        "tmdb": 73,
         "rotten_tomatoes": 94,
         "letterboxd": 74.2
       }
@@ -29,10 +29,10 @@
       "release_date": "2026-07-31",
       "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "buzz": {
-        "pos": 46,
-        "neu": 35,
-        "neg": 19,
-        "score": 59.0,
+        "pos": 43,
+        "neu": 37,
+        "neg": 20,
+        "score": 57.7,
         "analyzed": 400,
         "total": 2443,
         "video_id": "Tt5F0DQoWJA"
@@ -53,13 +53,13 @@
       "release_date": "2026-12-04",
       "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
       "buzz": {
-        "pos": 46,
-        "neu": 54,
-        "neg": 0,
+        "pos": 58,
+        "neu": 32,
+        "neg": 10,
         "score": 64.9,
-        "analyzed": 13,
-        "total": 16,
-        "video_id": "rRMJ_KGZoAk"
+        "analyzed": 400,
+        "total": 12436,
+        "video_id": "VL-xjzQFWsY"
       },
       "composite": 78.1,
       "spread": 18,
@@ -78,11 +78,11 @@
       "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "buzz": {
         "pos": 47,
-        "neu": 34,
-        "neg": 19,
+        "neu": 35,
+        "neg": 18,
         "score": 59.5,
         "analyzed": 400,
-        "total": 22253,
+        "total": 22258,
         "video_id": "NdvqHc56lE0"
       },
       "composite": 75.6,
@@ -109,37 +109,14 @@
         "video_id": "QMBDrPr5f-g"
       },
       "composite": 75.3,
-      "spread": 18.6,
+      "spread": 18.8,
       "contested": false,
       "sources": {
         "tmdb": 70,
         "imdb": 70,
         "rotten_tomatoes": 87,
         "metacritic": 79,
-        "letterboxd": 68.4
-      }
-    },
-    {
-      "title": "Werwulf",
-      "release_date": "2026-12-25",
-      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
-      "buzz": {
-        "pos": 57,
-        "neu": 28,
-        "neg": 15,
-        "score": 64.1,
-        "analyzed": 400,
-        "total": 11239,
-        "video_id": "cmjpadVj-Vk"
-      },
-      "composite": 73.1,
-      "spread": 10,
-      "contested": false,
-      "sources": {
-        "tmdb": 76,
-        "imdb": 76,
-        "metacritic": 66,
-        "letterboxd": 75.6
+        "letterboxd": 68.2
       }
     },
     {
@@ -148,22 +125,45 @@
       "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "buzz": {
         "pos": 48,
-        "neu": 34,
-        "neg": 18,
-        "score": 60.3,
+        "neu": 35,
+        "neg": 16,
+        "score": 60.6,
         "analyzed": 400,
         "total": 1991,
         "video_id": "fJH-wfSXnWg"
       },
-      "composite": 73.0,
+      "composite": 73.1,
       "spread": 9,
       "contested": false,
       "sources": {
-        "tmdb": 72,
+        "tmdb": 73,
         "imdb": 77,
         "rotten_tomatoes": 77,
         "metacritic": 68,
         "letterboxd": 70.4
+      }
+    },
+    {
+      "title": "Werwulf",
+      "release_date": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w342/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "buzz": {
+        "pos": 57,
+        "neu": 29,
+        "neg": 14,
+        "score": 64.1,
+        "analyzed": 400,
+        "total": 11292,
+        "video_id": "cmjpadVj-Vk"
+      },
+      "composite": 72.9,
+      "spread": 10,
+      "contested": false,
+      "sources": {
+        "tmdb": 74,
+        "imdb": 76,
+        "metacritic": 66,
+        "letterboxd": 76.0
       }
     },
     {
@@ -176,7 +176,7 @@
         "neg": 16,
         "score": 58.8,
         "analyzed": 158,
-        "total": 254,
+        "total": 256,
         "video_id": "IdIaiqvtUCw"
       },
       "composite": 69.9,
@@ -194,34 +194,34 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "buzz": {
-        "pos": 71,
-        "neu": 19,
+        "pos": 70,
+        "neu": 20,
         "neg": 10,
-        "score": 71.6,
+        "score": 71.2,
         "analyzed": 400,
-        "total": 4004,
+        "total": 4010,
         "video_id": "KXO21xZdUaM"
       },
-      "composite": 64.6,
-      "spread": 9.0,
+      "composite": 64.5,
+      "spread": 9.2,
       "contested": false,
       "sources": {
         "tmdb": 65,
         "rotten_tomatoes": 69,
-        "letterboxd": 60.0
+        "letterboxd": 59.8
       }
     },
     {
       "title": "Avengers: Doomsday",
       "release_date": "2026-12-18",
-      "poster": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "buzz": {
-        "pos": 32,
-        "neu": 38,
+        "pos": 31,
+        "neu": 39,
         "neg": 30,
-        "score": 49.4,
+        "score": 49.1,
         "analyzed": 400,
-        "total": 198748,
+        "total": 198757,
         "video_id": "irVNGjRFZGk"
       },
       "composite": 55.9,
@@ -239,13 +239,13 @@
       "release_date": "2026-12-25",
       "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "buzz": {
-        "pos": 53,
-        "neu": 33,
-        "neg": 14,
-        "score": 63.2,
-        "analyzed": 400,
-        "total": 13022,
-        "video_id": "zhApeaHMvfs"
+        "pos": 25,
+        "neu": 25,
+        "neg": 50,
+        "score": 36.3,
+        "analyzed": 4,
+        "total": 6,
+        "video_id": "XYe6KJ8oXKg"
       },
       "composite": 55.1,
       "spread": 26,
@@ -262,12 +262,12 @@
       "release_date": "2026-12-04",
       "poster": "https://image.tmdb.org/t/p/w342/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
       "buzz": {
-        "pos": 57,
-        "neu": 32,
-        "neg": 11,
-        "score": 65.2,
+        "pos": 55,
+        "neu": 33,
+        "neg": 12,
+        "score": 63.8,
         "analyzed": 400,
-        "total": 3230,
+        "total": 3232,
         "video_id": "FmM2giDwLAE"
       },
       "composite": 53.6,
@@ -286,19 +286,19 @@
       "release_date": "2026-11-25",
       "poster": "https://image.tmdb.org/t/p/w342/3WtMvpa21veH78hTvXATpuyA2N.jpg",
       "buzz": {
-        "pos": 43,
-        "neu": 39,
+        "pos": 42,
+        "neu": 40,
         "neg": 18,
-        "score": 59.8,
+        "score": 59.3,
         "analyzed": 400,
-        "total": 5877,
+        "total": 5882,
         "video_id": "vyISuWUWcFs"
       },
-      "composite": 52.3,
-      "spread": 30,
+      "composite": 52.2,
+      "spread": 29,
       "contested": true,
       "sources": {
-        "tmdb": 68,
+        "tmdb": 67,
         "imdb": 63,
         "rotten_tomatoes": 38,
         "metacritic": 39,
@@ -311,11 +311,11 @@
       "poster": "https://image.tmdb.org/t/p/w342/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
       "buzz": {
         "pos": 54,
-        "neu": 35,
-        "neg": 12,
-        "score": 63.8,
+        "neu": 34,
+        "neg": 11,
+        "score": 64.3,
         "analyzed": 400,
-        "total": 1297,
+        "total": 1309,
         "video_id": "881vWn0QZ2c"
       },
       "composite": 49.8,
